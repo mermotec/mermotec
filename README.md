@@ -21,6 +21,7 @@ Software developer. I build apps and mods for whatever I need, and putting them 
 
 | repo | what it does |
 |---|---|
+| [Israeli Police Overhaul - Continued](https://www.nexusmods.com/readyornot/mods/8284) | Ready or Not mod featuring authentic Israeli police uniforms, tactical gear, and specialized units. |
 | [ServerPress](https://www.curseforge.com/minecraft/mc-mods/serverpress) | Minecraft mod brings articles into Minecraft servers. |
 | [Extended-Hitbox](https://github.com/mermotec/Extended-Hitbox) | Minecraft mod that expands entity hitboxes so they're easier to hit. Toggle with a key or command. |
 | [Frequent-Traders](https://github.com/mermotec/Frequent-Traders) | Speedup Wandering Trader spawn rates, configurable. |
